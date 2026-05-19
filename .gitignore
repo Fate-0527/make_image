@@ -1,0 +1,35 @@
+# Pycache and python compiled files
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Editors and OS temporary files
+*.swp
+*~
+.DS_Store
+Thumbs.db
+*.log
+
+# Exclude downloaded datasets (raw image files and archives)
+*.zip
+*.tar
+*.gz
+*.tgz
+*.rar
+*.7z
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.bmp
+**/data/
+**/dataset/
+**/datasets/
+save/
