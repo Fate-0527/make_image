@@ -4,6 +4,7 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.py[cod]
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
@@ -33,3 +34,31 @@ Thumbs.db
 **/dataset/
 **/datasets/
 save/
+
+# Secrets and local credentials
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+*key*.json
+*secret*.json
+**/*key*.json
+**/*secret*.json
+my_json.json
+**/my_json.json
+nano-banana-*.json
+**/nano-banana-*.json
+
+# Logs and generated outputs
+logs/
+**/logs/
+outputs/
+**/outputs/
+
+# Local model/cache directories
+.cache/
+**/.cache/
+models/
+**/models/
